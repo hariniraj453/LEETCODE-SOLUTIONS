@@ -90,6 +90,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0055-jump-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0057-insert-interval/) | Medium |
+| [0075-sort-colors](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0075-sort-colors/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0189-rotate-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
@@ -127,6 +128,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0016-3sum-closest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0018-4sum/) | Medium |
 | [0056-merge-intervals](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0075-sort-colors/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -214,6 +216,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0027-remove-element](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0031-next-permutation](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0031-next-permutation/) | Medium |
+| [0075-sort-colors](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0075-sort-colors/) | Medium |
 | [0141-linked-list-cycle](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0141-linked-list-cycle/) | Easy |
 | [0189-rotate-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0287-find-the-duplicate-number/) | Medium |
@@ -347,6 +350,7 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0075-sort-colors/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -385,4 +389,8 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0416-partition-equal-subset-sum/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
