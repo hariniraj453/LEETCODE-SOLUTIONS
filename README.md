@@ -168,6 +168,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0669-trim-a-binary-search-tree](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [0733-flood-fill](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0743-network-delay-time/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -192,6 +193,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0322-coin-change](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0322-coin-change/) | Medium |
 | [0733-flood-fill](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0743-network-delay-time/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Bit Manipulation
@@ -226,12 +228,14 @@ I continuously practice coding challenges and update this repository with accept
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 | [0743-network-delay-time](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0743-network-delay-time/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -366,4 +370,12 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0322-coin-change/) | Medium |
+## Graph Coloring
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0785-is-graph-bipartite/) | Medium |
+## Bipartite Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0785-is-graph-bipartite/) | Medium |
 <!---LeetCode Topics End-->
