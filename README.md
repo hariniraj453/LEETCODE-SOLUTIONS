@@ -58,6 +58,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0038-count-and-say](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0038-count-and-say/) | Medium |
+| [0049-group-anagrams](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0058-length-of-last-word/) | Easy |
 | [0551-student-attendance-record-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0551-student-attendance-record-i/) | Easy |
 ## Dynamic Programming
@@ -88,6 +89,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0036-valid-sudoku](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0036-valid-sudoku/) | Medium |
 | [0046-permutations](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0046-permutations/) | Medium |
+| [0049-group-anagrams](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0049-group-anagrams/) | Medium |
 | [0055-jump-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0057-insert-interval/) | Medium |
@@ -115,6 +117,7 @@ I continuously practice coding challenges and update this repository with accept
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0036-valid-sudoku](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0036-valid-sudoku/) | Medium |
+| [0049-group-anagrams](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0049-group-anagrams/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0141-linked-list-cycle](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0146-lru-cache/) | Medium |
@@ -132,6 +135,7 @@ I continuously practice coding challenges and update this repository with accept
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0018-4sum/) | Medium |
+| [0049-group-anagrams](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0088-merge-sorted-array/) | Easy |
