@@ -91,6 +91,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0055-jump-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0057-insert-interval/) | Medium |
+| [0066-plus-one](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0088-merge-sorted-array/) | Easy |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -310,6 +311,7 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0029-divide-two-integers/) | Medium |
+| [0066-plus-one](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0070-climbing-stairs/) | Easy |
 | [0189-rotate-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
 | [0342-power-of-four](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0342-power-of-four/) | Easy |
