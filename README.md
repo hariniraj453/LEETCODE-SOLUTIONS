@@ -114,6 +114,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0036-valid-sudoku](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0036-valid-sudoku/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0141-linked-list-cycle](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0141-linked-list-cycle/) | Easy |
+| [0146-lru-cache](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0146-lru-cache/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0496-next-greater-element-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0496-next-greater-element-i/) | Easy |
 ## Divide and Conquer
@@ -228,6 +229,7 @@ I continuously practice coding challenges and update this repository with accept
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0146-lru-cache/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0295-find-median-from-data-stream/) | Hard |
 ## Data Stream
 | Problem Name | Difficulty |
@@ -266,6 +268,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0021-merge-two-sorted-lists](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0023-merge-k-sorted-lists](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0141-linked-list-cycle](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0141-linked-list-cycle/) | Easy |
+| [0146-lru-cache](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0146-lru-cache/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -396,4 +399,8 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0075-sort-colors/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
