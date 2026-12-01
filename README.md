@@ -108,6 +108,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0506-relative-ranks](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0506-relative-ranks/) | Easy |
 | [0724-find-pivot-index](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0733-flood-fill/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -125,6 +126,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0146-lru-cache](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0146-lru-cache/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0496-next-greater-element-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0496-next-greater-element-i/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -326,6 +328,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0189-rotate-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
 | [0342-power-of-four](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0342-power-of-four/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
@@ -340,6 +343,7 @@ I continuously practice coding challenges and update this repository with accept
 | ------- | ------- |
 | [0055-jump-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
