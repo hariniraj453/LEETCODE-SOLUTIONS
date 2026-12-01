@@ -113,6 +113,7 @@ I continuously practice coding challenges and update this repository with accept
 | [1091-shortest-path-in-binary-matrix](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -265,6 +266,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0036-valid-sudoku](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0036-valid-sudoku/) | Medium |
 | [0733-flood-fill](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -310,6 +312,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0287-find-the-duplicate-number](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0875-koko-eating-bananas/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
