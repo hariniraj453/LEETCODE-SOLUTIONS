@@ -106,6 +106,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0416-partition-equal-subset-sum](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0496-next-greater-element-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0496-next-greater-element-i/) | Easy |
 | [0506-relative-ranks](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0506-relative-ranks/) | Easy |
+| [0682-baseball-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0733-flood-fill/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
@@ -301,6 +302,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0032-longest-valid-parentheses](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0225-implement-stack-using-queues](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0496-next-greater-element-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0496-next-greater-element-i/) | Easy |
+| [0682-baseball-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0682-baseball-game/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -436,4 +438,8 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0682-baseball-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0682-baseball-game/) | Easy |
 <!---LeetCode Topics End-->
