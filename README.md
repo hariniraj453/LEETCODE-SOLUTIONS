@@ -410,6 +410,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
