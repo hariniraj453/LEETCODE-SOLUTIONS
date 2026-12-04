@@ -64,6 +64,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0072-edit-distance](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0072-edit-distance/) | Medium |
 | [0139-word-break](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0140-word-break-ii/) | Hard |
+| [0387-first-unique-character-in-a-string](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0420-strong-password-checker](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0551-student-attendance-record-i/) | Easy |
@@ -148,6 +149,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0146-lru-cache](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0146-lru-cache/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0355-design-twitter/) | Medium |
+| [0387-first-unique-character-in-a-string](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0496-next-greater-element-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0496-next-greater-element-i/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
@@ -201,6 +203,7 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0387-first-unique-character-in-a-string](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -505,6 +508,7 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0225-implement-stack-using-queues/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
