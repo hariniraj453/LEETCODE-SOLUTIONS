@@ -393,6 +393,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0070-climbing-stairs](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
+| [0258-add-digits](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0258-add-digits/) | Easy |
 | [0342-power-of-four](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0342-power-of-four/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
@@ -508,6 +509,7 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0067-add-binary/) | Medium |
+| [0258-add-digits](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0258-add-digits/) | Easy |
 | [0682-baseball-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0682-baseball-game/) | Easy |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
@@ -522,4 +524,8 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0139-word-break/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0258-add-digits](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0258-add-digits/) | Easy |
 <!---LeetCode Topics End-->
