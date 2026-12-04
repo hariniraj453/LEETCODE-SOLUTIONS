@@ -136,6 +136,7 @@ I continuously practice coding challenges and update this repository with accept
 | [1480-running-sum-of-1d-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [2974-minimum-number-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2974-minimum-number-game/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -179,6 +180,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0506-relative-ranks/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [2974-minimum-number-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2974-minimum-number-game/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -194,6 +196,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0743-network-delay-time](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [2974-minimum-number-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2974-minimum-number-game/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -515,6 +518,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0067-add-binary](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0067-add-binary/) | Medium |
 | [0258-add-digits](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0258-add-digits/) | Easy |
 | [0682-baseball-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0682-baseball-game/) | Easy |
+| [2974-minimum-number-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2974-minimum-number-game/) | Easy |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
