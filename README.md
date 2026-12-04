@@ -61,6 +61,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0049-group-anagrams](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0058-length-of-last-word/) | Easy |
 | [0072-edit-distance](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0072-edit-distance/) | Medium |
+| [0140-word-break-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0140-word-break-ii/) | Hard |
 | [0420-strong-password-checker](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0551-student-attendance-record-i/) | Easy |
@@ -75,6 +76,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0072-edit-distance](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0072-edit-distance/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0140-word-break-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0140-word-break-ii/) | Hard |
 | [0198-house-robber](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0416-partition-equal-subset-sum/) | Medium |
@@ -106,6 +108,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0140-word-break-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0140-word-break-ii/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0198-house-robber/) | Medium |
@@ -135,6 +138,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0036-valid-sudoku](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0036-valid-sudoku/) | Medium |
 | [0049-group-anagrams](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0049-group-anagrams/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0140-word-break-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0140-word-break-ii/) | Hard |
 | [0141-linked-list-cycle](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0146-lru-cache/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -411,6 +415,7 @@ I continuously practice coding challenges and update this repository with accept
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0046-permutations](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0046-permutations/) | Medium |
+| [0140-word-break-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0140-word-break-ii/) | Hard |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -447,6 +452,7 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0070-climbing-stairs/) | Easy |
+| [0140-word-break-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0140-word-break-ii/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -498,4 +504,8 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0140-word-break-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0140-word-break-ii/) | Hard |
 <!---LeetCode Topics End-->
