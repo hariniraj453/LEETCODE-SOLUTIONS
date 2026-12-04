@@ -60,6 +60,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0038-count-and-say](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0058-length-of-last-word/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0551-student-attendance-record-i/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -129,6 +130,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0146-lru-cache](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0146-lru-cache/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0355-design-twitter/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0496-next-greater-element-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0496-next-greater-element-i/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
 ## Divide and Conquer
@@ -149,6 +151,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0088-merge-sorted-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0088-merge-sorted-array/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0506-relative-ranks/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Heap (Priority Queue)
@@ -159,6 +162,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0355-design-twitter/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0407-trapping-rain-water-ii/) | Hard |
+| [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -167,10 +171,12 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
