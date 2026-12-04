@@ -60,6 +60,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0038-count-and-say](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0058-length-of-last-word/) | Easy |
+| [0420-strong-password-checker](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0551-student-attendance-record-i/) | Easy |
 ## Dynamic Programming
@@ -162,6 +163,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0355-design-twitter/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0407-trapping-rain-water-ii/) | Hard |
+| [0420-strong-password-checker](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0743-network-delay-time/) | Medium |
@@ -368,6 +370,7 @@ I continuously practice coding challenges and update this repository with accept
 | ------- | ------- |
 | [0055-jump-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0420-strong-password-checker](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0420-strong-password-checker/) | Hard |
 | [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
