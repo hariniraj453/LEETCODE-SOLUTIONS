@@ -71,6 +71,7 @@ I continuously practice coding challenges and update this repository with accept
 | [1832-check-if-the-sentence-is-pangram](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [3110-score-of-a-string](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/3110-score-of-a-string/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -142,6 +143,7 @@ I continuously practice coding challenges and update this repository with accept
 | [1901-find-a-peak-element-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2974-minimum-number-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2974-minimum-number-game/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -161,6 +163,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0496-next-greater-element-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0496-next-greater-element-i/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -330,6 +333,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0785-is-graph-bipartite](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -344,10 +348,12 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
