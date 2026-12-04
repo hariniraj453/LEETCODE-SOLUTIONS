@@ -108,6 +108,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0189-rotate-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0198-house-robber/) | Medium |
+| [0200-number-of-islands](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0322-coin-change](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -209,6 +210,7 @@ I continuously practice coding challenges and update this repository with accept
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0200-number-of-islands](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -239,6 +241,7 @@ I continuously practice coding challenges and update this repository with accept
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
 | [0322-coin-change](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0322-coin-change/) | Medium |
@@ -286,6 +289,7 @@ I continuously practice coding challenges and update this repository with accept
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
@@ -301,6 +305,7 @@ I continuously practice coding challenges and update this repository with accept
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0036-valid-sudoku/) | Medium |
 | [0063-unique-paths-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0063-unique-paths-ii/) | Medium |
+| [0200-number-of-islands](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0733-flood-fill](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
