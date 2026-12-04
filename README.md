@@ -69,6 +69,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0551-student-attendance-record-i/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -137,6 +138,7 @@ I continuously practice coding challenges and update this repository with accept
 | [1480-running-sum-of-1d-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2974-minimum-number-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2974-minimum-number-game/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
