@@ -70,6 +70,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0551-student-attendance-record-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0551-student-attendance-record-i/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [3110-score-of-a-string](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/3110-score-of-a-string/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
