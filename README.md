@@ -60,6 +60,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0038-count-and-say](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0058-length-of-last-word/) | Easy |
+| [0072-edit-distance](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0072-edit-distance/) | Medium |
 | [0420-strong-password-checker](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0551-student-attendance-record-i/) | Easy |
@@ -70,6 +71,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0032-longest-valid-parentheses](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0055-jump-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0055-jump-game/) | Medium |
 | [0070-climbing-stairs](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0070-climbing-stairs/) | Easy |
+| [0072-edit-distance](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0072-edit-distance/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0198-house-robber](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0198-house-robber/) | Medium |
