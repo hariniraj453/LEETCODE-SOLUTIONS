@@ -68,6 +68,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0420-strong-password-checker](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0551-student-attendance-record-i/) | Easy |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -154,6 +155,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0451-sort-characters-by-frequency](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0496-next-greater-element-i](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0496-next-greater-element-i/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0781-rabbits-in-forest/) | Medium |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
