@@ -60,6 +60,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0038-count-and-say](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0058-length-of-last-word/) | Easy |
+| [0067-add-binary](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0067-add-binary/) | Medium |
 | [0072-edit-distance](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0072-edit-distance/) | Medium |
 | [0140-word-break-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0140-word-break-ii/) | Hard |
 | [0420-strong-password-checker](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0420-strong-password-checker/) | Hard |
@@ -265,6 +266,7 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0029-divide-two-integers/) | Medium |
+| [0067-add-binary](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0067-add-binary/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0342-power-of-four](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0342-power-of-four/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1486-xor-operation-in-an-array/) | Easy |
@@ -383,6 +385,7 @@ I continuously practice coding challenges and update this repository with accept
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0029-divide-two-integers/) | Medium |
 | [0066-plus-one](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0067-add-binary/) | Medium |
 | [0070-climbing-stairs](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
@@ -499,6 +502,7 @@ I continuously practice coding challenges and update this repository with accept
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0067-add-binary/) | Medium |
 | [0682-baseball-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0682-baseball-game/) | Easy |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
