@@ -70,6 +70,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0010-regular-expression-matching](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0010-regular-expression-matching/) | Hard |
 | [0032-longest-valid-parentheses](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0055-jump-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0055-jump-game/) | Medium |
+| [0063-unique-paths-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0063-unique-paths-ii/) | Medium |
 | [0070-climbing-stairs](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0072-edit-distance/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
@@ -97,6 +98,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0055-jump-game](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0057-insert-interval/) | Medium |
+| [0063-unique-paths-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0063-unique-paths-ii/) | Medium |
 | [0066-plus-one](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0075-sort-colors/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -289,6 +291,7 @@ I continuously practice coding challenges and update this repository with accept
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0036-valid-sudoku/) | Medium |
+| [0063-unique-paths-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0063-unique-paths-ii/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0733-flood-fill](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
