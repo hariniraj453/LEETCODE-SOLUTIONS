@@ -250,6 +250,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0743-network-delay-time](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -282,6 +283,7 @@ I continuously practice coding challenges and update this repository with accept
 | [0785-is-graph-bipartite](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -334,6 +336,7 @@ I continuously practice coding challenges and update this repository with accept
 | [1514-path-with-maximum-probability](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -349,11 +352,13 @@ I continuously practice coding challenges and update this repository with accept
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/hariniraj453/LEETCODE-SOLUTIONS/tree/main/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
